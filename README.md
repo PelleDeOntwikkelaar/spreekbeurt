@@ -39,6 +39,8 @@ npx serve .
 
 ## Deployment
 
+Live at **https://info.pelledeontwikkelaar.be/spreekbeurt/**. The domain comes from the user site (`pelledeontwikkelaar.github.io`, custom domain `info.pelledeontwikkelaar.be`), so this repo needs no `CNAME` of its own.
+
 GitHub Pages: Settings → Pages → Source "Deploy from a branch", branch `main`, folder `/ (root)`. Every push to `main` redeploys. The site lives in a subfolder, so all asset paths are relative. `og:image` is the exception: it must be absolute for the WhatsApp preview.
 
 ## Structure

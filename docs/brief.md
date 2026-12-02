@@ -53,7 +53,7 @@ Focusrand: `--focus` is `--ink` op lichte vlakken en `--accent` binnen `.dark` (
 
 - **Hoofdtitel:** de mock gebruikt `clamp(64px, 13.5vw, 196px)`, maar dan breekt "VENNEBORGIAANSE" midden in het woord (op desktop en op 375 px). De titel schaalt nu mee met de containerbreedte: `clamp(40px, (100vw - 80px) / 7, 160px)`, op mobiel `(100vw - 40px) / 7`.
 - **Line-up op smal scherm (< 600 px):** namen onder elkaar, zonder de ruitjes die anders aan de regeleinden bleven hangen. Namen breken nooit intern (`.nowrap`).
-- **og:image** is een absolute URL (`https://pelledeontwikkelaar.github.io/spreekbeurt/…`): WhatsApp-previews lossen geen relatieve paden op. Pas die aan als de repo een andere naam of een eigen domein krijgt.
+- **og:image** is een absolute URL (`https://info.pelledeontwikkelaar.be/spreekbeurt/…`): WhatsApp-previews lossen geen relatieve paden op. De site draait onder het eigen domein van de user site (`info.pelledeontwikkelaar.be`); pas de URL aan als de repo een andere naam krijgt.
 - **Teksten** volgen de mock. Waar de master context afwijkt, zie de openstaande punten.
 
 ## Teksten
@@ -108,7 +108,7 @@ Zodra een geheime spreker een artiestennaam doorgeeft en op de site mag:
 - [ ] Wanneer de drie geheime sprekers op de site komen, met hun foto's.
 - [ ] Woordlengtes van het onderwerp van Pollokrates.
 - [ ] **WhatsApp-nummer:** `WHATSAPP_NUMBER` in `index.html` staat nu op het nummer uit koffiebar-chapel. Bevestigen of vervangen.
-- [ ] Repo-naam en eventueel eigen domein (dan `og:url` en `og:image` aanpassen).
+- [x] Repo `spreekbeurt`, live op https://info.pelledeontwikkelaar.be/spreekbeurt/
 - [ ] Catering in de master context staat nog niet op "alles veggie" (charcuterie, gehaktballetjes, spek), de site belooft 100% veggie.
 - [ ] Bevestigingsstatus in de master context loopt achter op de site ("Alle sprekers zijn bevestigd"). Nakijken.
 - [ ] Optioneel: wallet-pass via pass2u ("festivalbandje").
