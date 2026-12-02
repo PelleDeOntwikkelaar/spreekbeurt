@@ -59,7 +59,7 @@
   main{background:var(--paper)}
   a{color:inherit}
   p,h1,h2,h3,ol{margin:0}
-  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,.act:focus-visible{
     outline:3px solid var(--focus);outline-offset:3px;
   }
 
@@ -147,6 +147,28 @@
     .poster .row-1 .diamond{display:none}
   }
   .redacted{display:inline-block;width:var(--w,4em);height:.78em;background:var(--ink)}
+  /* ---------- Polaroid bij hover of focus op een spreker ---------- */
+  .act{position:relative;cursor:default}
+  .act-photo{
+    position:absolute;z-index:5;pointer-events:none;
+    width:168px;height:auto;max-width:none;
+    background:#FFFFFF;padding:10px 10px 34px;
+    box-shadow:0 14px 30px rgba(0,0,0,.35);
+    opacity:0;visibility:hidden;
+    transition:opacity .18s ease, transform .18s ease, visibility 0s linear .18s;
+  }
+  .act:hover .act-photo,.act:focus-visible .act-photo,.act:focus .act-photo{
+    opacity:1;visibility:visible;transition-delay:0s;
+  }
+  /* op de affiche: boven de naam */
+  .poster .act-photo{
+    bottom:calc(100% + .1em);left:50%;
+    transform:translateX(-50%) rotate(-7deg) translateY(8px);
+  }
+  .poster .act:hover .act-photo,.poster .act:focus-visible .act-photo,.poster .act:focus .act-photo{
+    transform:translateX(-50%) rotate(-7deg);
+  }
+  @media (prefers-reduced-motion:reduce){.act-photo{transition:none}}
   .poster-note{margin:36px auto 0;max-width:560px;text-align:center;font-style:italic;font-size:18px;line-height:1.55}
   .hero-actions{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:48px}
 
@@ -228,7 +250,7 @@
 
     <section id="lineup" class="lineup" aria-label="Line-up">
       <div class="poster">
-        <p class="row-1"><span class="nowrap">Sibi Bonaparte</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap">Zus Van</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap as-given">de KRONKel</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap">Pollokrates</span></p>
+        <p class="row-1"><span class="nowrap">Sibi Bonaparte</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap">Zus Van</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap as-given">de KRONKel</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap act" tabindex="0">Pollokrates<img class="act-photo" src="assets/sprekers/pollokrates.jpg" alt="Foto van Pollokrates" width="639" height="960"></span></p>
         <p class="row-2" role="img" aria-label="naam nog geheim"><span class="redacted" style="--w:4.2em"></span><span class="redacted" style="--w:3.4em"></span><span class="redacted" style="--w:5em"></span></p>
         <p class="row-3">en drie geheime sprekers</p>
       </div>
