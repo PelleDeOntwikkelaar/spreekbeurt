@@ -132,8 +132,11 @@
   .lineup{margin-top:72px;border-top:4px solid var(--accent);padding-top:40px}
   .poster{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.95;text-align:center}
   .poster .row-1{font-size:clamp(44px,8vw,112px)}
-  .poster .row-2{margin-top:18px;font-size:clamp(30px,5vw,68px);color:var(--accent);word-spacing:.35em}
-  .poster .row-3{margin-top:22px;font-size:clamp(22px,3vw,40px)}
+  .poster .row-2{
+    margin-top:22px;font-size:clamp(30px,5vw,68px);
+    display:flex;flex-wrap:wrap;justify-content:center;gap:.25em .4em;
+  }
+  .poster .row-3{margin-top:16px;font-size:clamp(22px,3vw,40px);color:var(--accent)}
   .diamond{
     display:inline-block;width:.22em;height:.22em;background:var(--accent);
     transform:rotate(45deg) translateY(-.2em);margin:0 .25em;
@@ -143,7 +146,7 @@
     .poster .row-1 .nowrap{display:block}
     .poster .row-1 .diamond{display:none}
   }
-  .redacted{display:inline-block;width:5.5em;height:.78em;background:var(--ink);vertical-align:-.06em}
+  .redacted{display:inline-block;width:var(--w,4em);height:.78em;background:var(--ink)}
   .poster-note{margin:36px auto 0;max-width:560px;text-align:center;font-style:italic;font-size:18px;line-height:1.55}
   .hero-actions{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:48px}
 
@@ -225,11 +228,11 @@
 
     <section id="lineup" class="lineup" aria-label="Line-up">
       <div class="poster">
-        <p class="row-1"><span class="nowrap">Sibi Bonaparte</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap">Zus Van</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap as-given">de KRONKel</span></p>
-        <p class="row-2">Jef Wout Pol</p>
-        <p class="row-3">en een geheime spreker <span class="redacted" role="img" aria-label="naam nog geheim"></span></p>
+        <p class="row-1"><span class="nowrap">Sibi Bonaparte</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap">Zus Van</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap as-given">de KRONKel</span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap">Pollokrates</span></p>
+        <p class="row-2" role="img" aria-label="naam nog geheim"><span class="redacted" style="--w:4.2em"></span><span class="redacted" style="--w:3.4em"></span><span class="redacted" style="--w:5em"></span></p>
+        <p class="row-3">en drie geheime sprekers</p>
       </div>
-      <p class="poster-note">De grootte op deze affiche hangt van één ding af: of je al een artiestennaam hebt doorgegeven.</p>
+      <p class="poster-note">De volgorde op de affiche is compleet willekeurig.</p>
     </section>
 
     <div class="hero-actions">
