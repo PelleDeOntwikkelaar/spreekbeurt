@@ -154,6 +154,24 @@
   .stamp span:nth-child(3){font-size:22px}
   .food .caption{margin-top:4px}
   .food p:last-child{margin-top:12px;line-height:1.6}
+
+  /* ---------- RSVP ---------- */
+  .rsvp{background:var(--accent);padding:96px 0}
+  .rsvp .lead{max-width:26em}
+  .rsvp-form{display:flex;flex-direction:column;gap:20px;font-size:18px}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field span{font-weight:600}
+  .field input,.field select{
+    font:inherit;min-height:44px;padding:14px 16px;border:2px solid var(--ink);border-radius:4px;
+    background:var(--card);color:var(--ink);width:100%;
+  }
+  .rsvp-form .btn{align-self:flex-start;padding:16px 36px}
+
+  /* ---------- Footer ---------- */
+  .footer{background:var(--ground);color:var(--light);padding:56px 0}
+  .footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:baseline}
+  .footer .bye{font-family:var(--display);font-weight:900;font-size:36px;text-transform:uppercase;color:var(--accent)}
+  .footer .hosts{font-style:italic;font-size:18px}
 </style>
 </head>
 <body>
@@ -289,7 +307,58 @@
     </div>
   </section>
 
+  <section id="rsvp" class="rsvp" aria-labelledby="rsvp-title">
+    <div class="wrap two">
+      <div>
+        <h2 id="rsvp-title" class="section-title">Kom je als +1?</h2>
+        <p class="lead">Alle sprekers zijn bevestigd. Kom je mee als +1, laat het ons dan weten. Je antwoord gaat als WhatsApp-bericht naar de hosts.</p>
+      </div>
+      <form class="rsvp-form" onsubmit="event.preventDefault(); sendRSVP(this);">
+        <label class="field">
+          <span>Naam</span>
+          <input type="text" name="name" placeholder="Je naam" autocomplete="name" required>
+        </label>
+        <label class="field">
+          <span>Ik kom mee met</span>
+          <select name="speaker">
+            <option>de KRONKel</option>
+            <option>Sibi Bonaparte</option>
+            <option>Zus Van</option>
+            <option>Jef</option>
+            <option>Pol</option>
+            <option>Wout</option>
+            <option>De geheime spreker</option>
+          </select>
+        </label>
+        <button class="btn btn-ink" type="submit">Stuur via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
 </main>
+
+<footer class="footer dark">
+  <div class="wrap">
+    <p class="bye">Tot woensdag</p>
+    <p class="hosts">Pellekes en generaal Lo, Venneborgiaans Theater</p>
+  </div>
+</footer>
+
+<script>
+  // Nummer van de host die de RSVP's ontvangt: internationaal formaat, zonder +.
+  // Overgenomen uit koffiebar-chapel; nog te bevestigen (zie docs/brief.md).
+  const WHATSAPP_NUMBER = '32498655565';
+
+  function sendRSVP(form){
+    const data = new FormData(form);
+    const name = (data.get('name') || '').trim() || 'iemand';
+    const speaker = data.get('speaker');
+    const msg = 'Hoi Pellekes en generaal Lo! ' + name +
+      ' hier. Ik kom op 9/12 mee als +1 van ' + speaker + '. Tot dan!';
+    const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg);
+    window.open(url, '_blank', 'noopener');
+  }
+</script>
 
 </body>
 </html>
