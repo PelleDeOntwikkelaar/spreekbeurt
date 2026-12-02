@@ -120,6 +120,40 @@
   .redacted{display:inline-block;width:5.5em;height:.78em;background:var(--ink);vertical-align:-.06em}
   .poster-note{margin:36px auto 0;max-width:560px;text-align:center;font-style:italic;font-size:18px;line-height:1.55}
   .hero-actions{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:48px}
+
+  /* ---------- Onderwerpen ---------- */
+  .sets{padding:96px 0 32px}
+  .cards{display:flex;flex-direction:column;gap:28px}
+  .card{background:var(--card);border-radius:4px;padding:28px 32px}
+  .card h3{font-size:32px}
+  .card p{margin-top:8px;font-size:20px;line-height:1.5;font-style:italic}
+  .embargo{font-size:18px;line-height:1.6;color:var(--muted)}
+
+  /* ---------- Programma ---------- */
+  .programma{padding:64px 0}
+  .slots{list-style:none;padding:0;font-size:19px;line-height:1.45}
+  .slot time{font-family:var(--display);font-weight:800;font-size:24px;line-height:1.2}
+
+  /* ---------- Huisregels ---------- */
+  .huisregels{background:var(--ink);color:var(--paper);padding:96px 0;margin-top:32px}
+  .huisregels .section-title{color:var(--accent);margin-bottom:48px}
+  .rules p{margin-top:10px;line-height:1.6}
+
+  /* ---------- Food line-up ---------- */
+  .foodsec{padding:96px 0}
+  .food-head{display:flex;flex-wrap:wrap;align-items:center;gap:24px 40px;margin-bottom:40px}
+  .stamp{
+    width:132px;height:132px;border-radius:50%;flex:none;
+    border:4px solid var(--ground);outline:2px solid var(--ground);outline-offset:-12px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+    transform:rotate(-12deg);
+    font-family:var(--display);font-weight:900;text-transform:uppercase;color:var(--ground);line-height:.9;
+  }
+  .stamp span:nth-child(1){font-size:15px;letter-spacing:.06em}
+  .stamp span:nth-child(2){font-size:34px}
+  .stamp span:nth-child(3){font-size:22px}
+  .food .caption{margin-top:4px}
+  .food p:last-child{margin-top:12px;line-height:1.6}
 </style>
 </head>
 <body>
@@ -162,6 +196,99 @@
 </header>
 
 <main>
+
+  <section class="sets" aria-labelledby="sets-title">
+    <div class="wrap two">
+      <div>
+        <h2 id="sets-title" class="section-title">Wat er op het spel staat</h2>
+        <p class="lead">Zeven sprekers. Elk één volstrekt willekeurig onderwerp, exact tien minuten, een veel te serieuze blik en een vlijmscherpe PowerPoint.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3 class="subhead">Sibi Bonaparte</h3>
+          <p>De Franse monarchie: un jeu pour le trône</p>
+        </article>
+        <article class="card">
+          <h3 class="subhead">Zus Van</h3>
+          <p>50 tinten wit: een collega-analyse door iemand wiens leven momenteel draait om tinten witte verf</p>
+        </article>
+        <article class="card">
+          <h3 class="subhead as-given">de KRONKel</h3>
+          <p>Verborgen rivieren</p>
+        </article>
+        <p class="embargo">Jef, Wout en Pol houden hun onderwerp nog even onder embargo. De geheime spreker ook zijn of haar naam.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="programma" class="programma" aria-labelledby="prog-title">
+    <div class="wrap two">
+      <div>
+        <h2 id="prog-title" class="section-title">Programma</h2>
+        <p class="lead">Eén podium, één tv, één veel te kleine living. De volgorde van de sprekers maken we op de avond zelf bekend.</p>
+      </div>
+      <ol class="slots">
+        <li class="slot"><time datetime="19:00">19:00</time><span>Deuren open, borrelplanken en drankstation</span></li>
+        <li class="slot"><time datetime="19:20">19:20</time><span>Officiële opening door Pellekes en generaal Lo</span></li>
+        <li class="slot"><time datetime="19:30">19:30</time><span>Blok 1: drie sprekers, elk exact 10 minuten</span></li>
+        <li class="slot"><time datetime="20:25">20:25</time><span>Grote pauze, warm uit de oven</span></li>
+        <li class="slot"><time datetime="20:55">20:55</time><span>Blok 2: vier sprekers, elk exact 10 minuten</span></li>
+        <li class="slot"><time datetime="22:00">22:00</time><span>Dankwoord en afsluiting</span></li>
+        <li class="slot"><time datetime="22:15">22:15</time><span>Einde. Applaus mag blijven duren.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="huisregels" class="huisregels dark" aria-labelledby="regels-title">
+    <div class="wrap">
+      <h2 id="regels-title" class="section-title">Huisregels</h2>
+      <div class="rules">
+        <div>
+          <h3 class="subhead">Exact tien minuten</h3>
+          <p>Niet negen, niet elf. De hosts houden de klok in de gaten, met de bijbehorende blik.</p>
+        </div>
+        <div>
+          <h3 class="subhead">PowerPoint vooraf</h3>
+          <p>Bezorg je presentatie vooraf als .pptx of .pdf. Alles draait op één laptop, dus geen gewissel tussen de sets.</p>
+        </div>
+        <div>
+          <h3 class="subhead">Zestien zitjes</h3>
+          <p>De zaal is befaamd maar exclusief. Elke spreker brengt maximaal één +1 mee.</p>
+        </div>
+        <div>
+          <h3 class="subhead">Alles is gratis</h3>
+          <p>Geen munten, geen bonnetjes. Het drankstation werkt in zelfbediening.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="foodsec" aria-labelledby="food-title">
+    <div class="wrap">
+      <div class="food-head">
+        <h2 id="food-title" class="section-title">Food line-up</h2>
+        <p class="stamp" role="img" aria-label="Stempel: alles is vegetarisch"><span>Goedgekeurd</span><span>100%</span><span>Veggie</span></p>
+      </div>
+      <div class="food">
+        <div>
+          <h3 class="subhead">Borrelplanken</h3>
+          <p class="caption">Vanaf 19:00</p>
+          <p>Kazen, gegrilde groenten, stokbrood, olijven en drie dips.</p>
+        </div>
+        <div>
+          <h3 class="subhead">Warm uit de oven</h3>
+          <p class="caption">In de pauze, 20:25</p>
+          <p>Mini-quiches, veggie balletjes in satésaus en bladerdeeghapjes.</p>
+        </div>
+        <div>
+          <h3 class="subhead">Drankstation</h3>
+          <p class="caption">De hele avond</p>
+          <p>Wijn, pils, speciaalbier, water en frisdrank. Schenk jezelf in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 </body>
