@@ -49,6 +49,7 @@ GitHub Pages: Settings → Pages → Source "Deploy from a branch", branch `main
 ├── assets/
 │   ├── favicon.png
 │   ├── apple-touch-icon.png
+│   ├── sprekers/       # speaker photos for the polaroid hover
 │   └── og-image.png    # 1200×630 share image for WhatsApp
 ├── docs/
 │   └── brief.md        # tokens, copy, decisions, open items

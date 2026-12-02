@@ -58,17 +58,26 @@ Focusrand: `--focus` is `--ink` op lichte vlakken en `--accent` binnen `.dark` (
 
 ## Teksten
 
+> **Deze repo en de paginabron zijn publiek.** Zet de echte namen van de geheime sprekers en de echte titels van de onderwerpen nergens in deze repo: niet in de HTML (ook niet verborgen of in een data-attribuut), niet in de docs, niet in commitberichten.
+
 ### Line-up
-- Bovenste rij: Sibi Bonaparte, Zus Van, de KRONKel
-- Tweede rij: Jef, Wout, Pol
-- Derde rij: en een geheime spreker
+- Bovenste rij: Sibi Bonaparte, Zus Van, de KRONKel, Pollokrates
+- Tweede rij: drie zwarte balken, voor schermlezers één afbeelding "naam nog geheim"
+- Derde rij (roze): en drie geheime sprekers
+- Noot: "De volgorde op de affiche is compleet willekeurig."
 
 ### Onderwerpen
-| Spreker | Onderwerp |
-| --- | --- |
-| Sibi Bonaparte | De Franse monarchie: un jeu pour le trône |
-| Zus Van | 50 tinten wit: een collega-analyse door iemand wiens leven momenteel draait om tinten witte verf |
-| de KRONKel | Verborgen rivieren |
+Geheim tot de spreker het woord neemt. Elke kaart toont per woord een roze blok (`<span style="--n:LETTERS">`, ~0,52em per letter), als één afbeelding met `aria-label="Onderwerp nog geheim"`. In de bron staan alleen woordlengtes.
+
+De woordlengtes van Pollokrates zijn voorlopig placeholders.
+
+### Foto's (polaroid)
+Foto's staan in `assets/sprekers/`, ~640 px breed, zonder metadata. Een naam of kaart met foto is een `.act` met `tabindex="0"` en daarin `<img class="act-photo">`; de polaroid verschijnt op hover en focus (boven de naam op de affiche, rechtsboven op de kaart).
+
+### Food line-up
+- Borrelplanken (vanaf 19:00): Nog aan te kondigen.
+- Warm uit de oven (in de pauze, 20:25): Nog aan te kondigen.
+- Drankstation (de hele avond): Wijn, pintekes, water, melk, koffie, thee, ...
 
 ### Programma
 | Tijd | |
@@ -86,18 +95,20 @@ Focusrand: `--focus` is `--ink` op lichte vlakken en `--accent` binnen `.dark` (
 
 ## Een spreker toevoegen
 
-Zodra Jef, Wout of Pol een artiestennaam en onderwerp doorgeeft:
+Zodra een geheime spreker een artiestennaam doorgeeft en op de site mag:
 
-1. Verplaats de naam in `index.html` van `.row-2` naar `.row-1` (in een `<span class="nowrap">`, met een `.diamond` ervoor).
-2. Voeg een `<article class="card">` toe onder "Wat er op het spel staat" en pas de embargo-zin aan.
-3. Pas de `<option>` in de RSVP-keuzelijst aan.
+1. Voeg de artiestennaam in `index.html` toe aan `.row-1` (in een `<span class="nowrap">`, met een `.diamond` ervoor) en haal één `.redacted` balk weg uit `.row-2`. Pas "en drie geheime sprekers" aan.
+2. Voeg een `<article class="card">` toe onder "Wat er op het spel staat", met alleen de woordlengtes van het onderwerp, en pas de embargo-zin aan.
+3. Voeg een `<option>` toe aan de RSVP-keuzelijst.
+4. Met foto: zet ze in `assets/sprekers/` en maak naam en kaart een `.act` (zie Pollokrates).
 
 ## Openstaande punten
 
-- [ ] Artiestennamen en onderwerpen van Jef, Wout en Pol.
-- [ ] De geheime spreker: blijft de naam geheim tot op de avond?
+- [ ] Artiestennamen en onderwerpen van de geheime sprekers.
+- [ ] Wanneer de drie geheime sprekers op de site komen, met hun foto's.
+- [ ] Woordlengtes van het onderwerp van Pollokrates.
 - [ ] **WhatsApp-nummer:** `WHATSAPP_NUMBER` in `index.html` staat nu op het nummer uit koffiebar-chapel. Bevestigen of vervangen.
 - [ ] Repo-naam en eventueel eigen domein (dan `og:url` en `og:image` aanpassen).
 - [ ] Catering in de master context staat nog niet op "alles veggie" (charcuterie, gehaktballetjes, spek), de site belooft 100% veggie.
-- [ ] Master context noemt Katrien en Elisabeth en 4/7 bevestigd, de site zegt "Alle sprekers zijn bevestigd". Nakijken.
+- [ ] Bevestigingsstatus in de master context loopt achter op de site ("Alle sprekers zijn bevestigd"). Nakijken.
 - [ ] Optioneel: wallet-pass via pass2u ("festivalbandje").
