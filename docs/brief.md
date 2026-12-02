@@ -82,7 +82,7 @@ Foto's staan in `assets/sprekers/`, ~640 px breed, zonder metadata. Een naam of 
 ### Programma
 | Tijd | |
 | --- | --- |
-| 19:00 | Deuren open, borrelplanken en drankstation |
+| 19:00 | Deuren open, apero(l) en drankstation |
 | 19:20 | Officiële opening door Pellekes en generaal Lo |
 | 19:30 | Blok 1: drie sprekers, elk exact 10 minuten |
 | 20:25 | Grote pauze, warm uit de oven |
