@@ -75,7 +75,7 @@ De woordlengtes van Pollokrates zijn voorlopig placeholders.
 Foto's staan in `assets/sprekers/`, ~640 px breed, zonder metadata. Een naam of kaart met foto is een `.act` met `tabindex="0"` en daarin `<img class="act-photo">`; de polaroid verschijnt op hover en focus (boven de naam op de affiche, rechtsboven op de kaart).
 
 ### Food line-up
-- Borrelplanken (vanaf 19:00): Nog aan te kondigen.
+- Apero(l) (vanaf 19:00): Nog aan te kondigen.
 - Warm uit de oven (in de pauze, 20:25): Nog aan te kondigen.
 - Drankstation (de hele avond): Wijn, pintekes, water, melk, koffie, thee, ...
 
