@@ -177,7 +177,16 @@
   .cards{display:flex;flex-direction:column;gap:28px}
   .card{background:var(--card);border-radius:4px;padding:28px 32px}
   .card h3{font-size:32px}
-  .card p{margin-top:8px;font-size:20px;line-height:1.5;font-style:italic}
+  .card{position:relative}
+  /* geheim onderwerp: per woord een roze blok van ~0,52em per letter */
+  .secret{display:flex;flex-wrap:wrap;gap:.35em .3em;margin-top:14px;font-size:20px}
+  .secret span{display:block;height:.85em;width:calc(var(--n) * .52em);background:var(--accent);border-radius:2px}
+  /* op een kaart: polaroid rechtsboven */
+  .card .act-photo{
+    top:-28px;right:-14px;width:128px;padding:8px 8px 26px;
+    transform:rotate(6deg) translateY(8px);
+  }
+  .card.act:hover .act-photo,.card.act:focus-visible .act-photo,.card.act:focus .act-photo{transform:rotate(6deg)}
   .embargo{font-size:18px;line-height:1.6;color:var(--muted)}
 
   /* ---------- Programma ---------- */
@@ -275,17 +284,22 @@
       <div class="cards">
         <article class="card">
           <h3 class="subhead">Sibi Bonaparte</h3>
-          <p>De Franse monarchie: un jeu pour le trône</p>
+          <p class="secret" role="img" aria-label="Onderwerp nog geheim"><span style="--n:2"></span><span style="--n:6"></span><span style="--n:9"></span><span style="--n:2"></span><span style="--n:3"></span><span style="--n:4"></span><span style="--n:2"></span><span style="--n:5"></span></p>
         </article>
         <article class="card">
           <h3 class="subhead">Zus Van</h3>
-          <p>50 tinten wit: een collega-analyse door iemand wiens leven momenteel draait om tinten witte verf</p>
+          <p class="secret" role="img" aria-label="Onderwerp nog geheim"><span style="--n:2"></span><span style="--n:6"></span><span style="--n:3"></span><span style="--n:3"></span><span style="--n:15"></span><span style="--n:4"></span><span style="--n:6"></span><span style="--n:5"></span><span style="--n:5"></span><span style="--n:9"></span><span style="--n:6"></span><span style="--n:2"></span><span style="--n:6"></span><span style="--n:5"></span><span style="--n:4"></span></p>
         </article>
         <article class="card">
           <h3 class="subhead as-given">de KRONKel</h3>
-          <p>Verborgen rivieren</p>
+          <p class="secret" role="img" aria-label="Onderwerp nog geheim"><span style="--n:9"></span><span style="--n:8"></span></p>
         </article>
-        <p class="embargo">Jef, Wout en Pol houden hun onderwerp nog even onder embargo. De geheime spreker ook zijn of haar naam.</p>
+        <article class="card act" tabindex="0">
+          <h3 class="subhead">Pollokrates</h3>
+          <p class="secret" role="img" aria-label="Onderwerp nog geheim"><span style="--n:4"></span><span style="--n:9"></span><span style="--n:3"></span><span style="--n:6"></span></p>
+          <img class="act-photo" src="assets/sprekers/pollokrates.jpg" alt="Foto van Pollokrates" width="639" height="960">
+        </article>
+        <p class="embargo">Alle onderwerpen blijven onder embargo tot de spreker het woord neemt. De namen van de drie geheime sprekers volgen nog.</p>
       </div>
     </div>
   </section>
