@@ -72,7 +72,10 @@ Geheim tot de spreker het woord neemt. Elke kaart toont per woord een roze blok 
 De woordlengtes van Pollokrates en Jebbametdepet zijn voorlopig placeholders.
 
 ### Foto's (polaroid)
-Foto's staan in `assets/sprekers/`, ~640 px breed, zonder metadata, met een alt-tekst die beschrijft wat je ziet. Nu: `sibi-bonaparte.jpg`, `pollokrates.jpg`, `jebbametdepet.jpg` (uitgesneden op de spreker alleen; de bron was maar 369 px breed, dus deze is 220 × 330). Zus Van en de KRONKel krijgen de hover zodra hun foto er is. Een naam of kaart met foto is een `.act` met `tabindex="0"` en daarin `<img class="act-photo">`; de polaroid verschijnt op hover en focus (boven de naam op de affiche, rechtsboven op de kaart).
+Foto's staan in `assets/sprekers/`, ~640 px breed, zonder metadata, met een alt-tekst die beschrijft wat je ziet. Nu: `sibi-bonaparte.jpg`, `pollokrates.jpg`, `jebbametdepet.jpg` (uitgesneden op de spreker alleen; de bron was maar 369 px breed, dus deze is 220 × 330). Twee plekken:
+
+- **Affiche:** een naam met foto is een `.act` met `tabindex="0"` en daarin `<img class="act-photo">`; de polaroid verschijnt op hover en focus boven de naam.
+- **Kaarten ("Wat er op het spel staat"):** de foto staat altijd links naast de naam, als polaroid (`<div class="pic"><img …></div>`), om en om schuin. Zonder foto: `<div class="pic" aria-hidden="true"><span class="ph">?</span></div>`, een bordgroen vlak met een roze vraagteken (nu Zus Van en de KRONKel).
 
 ### Food line-up
 - Apero(l) (vanaf 19:00): Nog aan te kondigen.
@@ -100,7 +103,7 @@ Zodra een geheime spreker een artiestennaam doorgeeft en op de site mag:
 1. Voeg de artiestennaam in `index.html` toe aan `.row-1` (in een `<span class="nowrap">`, met een `.diamond` ervoor) en haal één `.redacted` balk weg uit `.row-2`. Pas "en twee geheime sprekers" aan. Zet de `<br class="poster-br">` zo dat de regels niet breder worden dan de container (controleer van 601 tot 1920 px).
 2. Voeg een `<article class="card">` toe onder "Wat er op het spel staat", met alleen de woordlengtes van het onderwerp, en pas de embargo-zin aan.
 3. Voeg een `<option>` toe aan de RSVP-keuzelijst.
-4. Met foto: zet ze in `assets/sprekers/` en maak naam en kaart een `.act` (zie Pollokrates).
+4. Met foto: zet ze in `assets/sprekers/`, maak de naam op de affiche een `.act` en vervang het vraagteken op de kaart door de `<img>` (zie Pollokrates).
 
 ## Openstaande punten
 
