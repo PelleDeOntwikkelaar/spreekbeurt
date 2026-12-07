@@ -110,7 +110,7 @@ Zodra een geheime spreker een artiestennaam doorgeeft en op de site mag:
 ## Openstaande punten
 
 - [ ] Artiestennaam en onderwerp van de laatste geheime spreker.
-- [ ] Wanneer de laatste geheime spreker op de site komt, met foto, 
+- [ ] Wanneer de laatste geheime spreker op de site komt, met foto.
 - [ ] Huisregel "Zestien zitjes": met het duo komt er een persoon bij. Nog te beslissen hoe de +1 voor het duo werkt.
 - [ ] Woordlengtes van de onderwerpen van Pollokrates en Jebbametdepet.
 - [ ] Grotere foto van Jebbametdepet (nu 220 px breed).
