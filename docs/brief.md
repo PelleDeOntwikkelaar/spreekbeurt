@@ -62,7 +62,7 @@ Focusrand: `--focus` is `--ink` op lichte vlakken en `--accent` binnen `.dark` (
 
 ### Line-up
 - Bovenste rij (6 aangekondigd): Sibi Bonaparte, Zus Van, de KRONKel, Pollokrates, Jebbametdepet, Ministerie van romantische tegenslag (een duo). Op brede schermen vaste regels (`<br class="poster-br">`): Sibi Bonaparte ◆ Zus Van / de KRONKel ◆ Pollokrates / Jebbametdepet / Ministerie van romantische tegenslag, zodat er geen ruitjes aan de regeleinden hangen.
-- De duonaam is te lang voor een regel naast een andere naam (~15,6em, de regel is ~11,2em). Hij staat als `.long` op een eigen regel, op 0,6em boven 600 px; daaronder op volle grootte, brekend tussen woorden. Geen ruitje ervoor: dat zou aan het begin van de regel hangen. Lettergrootte `clamp(44px, 8vw, 100px)`: bij 112 px brak de middelste regel vanaf 1440 px breed.
+- De duonaam is te lang voor een regel naast een andere naam (~15,6em, de regel is ~11,2em). Hij staat als `.long` (`display:table`, zodat hover-foto en focusrand de tekst volgen) op een eigen regel, op 0,6em boven 600 px; daaronder op volle grootte, brekend tussen woorden. Geen ruitje ervoor: dat zou aan het begin van de regel hangen. Lettergrootte `clamp(44px, 8vw, 100px)`: bij 112 px brak de middelste regel vanaf 1440 px breed.
 - Tweede rij: één zwarte balk (1 geheim), voor schermlezers één afbeelding "naam nog geheim"
 - Derde rij (roze): en één geheime spreker
 - Embargo-zin: "De naam van de laatste geheime spreker volgt nog."
@@ -74,10 +74,10 @@ Geheim tot de spreker het woord neemt. Elke kaart toont per woord een roze blok 
 De woordlengtes van Pollokrates en Jebbametdepet zijn voorlopig placeholders.
 
 ### Foto's (polaroid)
-Foto's staan in `assets/sprekers/`, ~640 px breed, zonder metadata, met een alt-tekst die beschrijft wat je ziet. Nu: `sibi-bonaparte.jpg`, `pollokrates.jpg`, `dekronkel.jpg` (640 × 853), `jebbametdepet.jpg` (uitgesneden op de spreker alleen; de bron was maar 369 px breed, dus deze is 220 × 330). Twee plekken:
+Foto's staan in `assets/sprekers/`, ~640 px breed, zonder metadata, met een alt-tekst die beschrijft wat je ziet. Nu: `sibi-bonaparte.jpg`, `zusvan.jpg`, `dekronkel.jpg`, `pollokrates.jpg`, `ministerie.jpg` (zwart-wit), `jebbametdepet.jpg` (uitgesneden op de spreker alleen; de bron was maar 369 px breed, dus deze is 220 × 330). Twee plekken:
 
 - **Affiche:** een naam met foto is een `.act` met `tabindex="0"` en daarin `<img class="act-photo">`; de polaroid verschijnt op hover en focus boven de naam.
-- **Kaarten ("Wat er op het spel staat"):** de foto staat altijd links naast de naam, als polaroid (`<div class="pic"><img …></div>`), om en om schuin. Zonder foto: `<div class="pic" aria-hidden="true"><span class="ph">?</span></div>`, een bordgroen vlak met een roze vraagteken (nu Zus Van en Ministerie van romantische tegenslag).
+- **Kaarten ("Wat er op het spel staat"):** de foto staat altijd links naast de naam, als polaroid (`<div class="pic"><img …></div>`), om en om schuin. Zonder foto: `<div class="pic" aria-hidden="true"><span class="ph">?</span></div>`, een bordgroen vlak met een roze vraagteken (nu geen: alle aangekondigde sprekers hebben een foto).
 
 ### Food line-up
 - Apero(l) (vanaf 19:00): Nog aan te kondigen.
@@ -110,7 +110,7 @@ Zodra een geheime spreker een artiestennaam doorgeeft en op de site mag:
 ## Openstaande punten
 
 - [ ] Artiestennaam en onderwerp van de laatste geheime spreker.
-- [ ] Wanneer de laatste geheime spreker op de site komt, met foto, en de foto's van Zus Van en Ministerie van romantische tegenslag.
+- [ ] Wanneer de laatste geheime spreker op de site komt, met foto, 
 - [ ] Huisregel "Zestien zitjes": met het duo komt er een persoon bij. Nog te beslissen hoe de +1 voor het duo werkt.
 - [ ] Woordlengtes van de onderwerpen van Pollokrates en Jebbametdepet.
 - [ ] Grotere foto van Jebbametdepet (nu 220 px breed).
