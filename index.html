@@ -134,11 +134,8 @@
   .poster .row-1{font-size:clamp(44px,8vw,100px)}
   /* lange naam (duo): eigen regel, kleiner op brede schermen, breekt tussen woorden */
   .poster .row-1 .long{display:table;margin:.15em auto 0;font-size:.6em;line-height:.95}
-  .poster .row-2{
-    margin-top:22px;font-size:clamp(30px,5vw,68px);
-    display:flex;flex-wrap:wrap;justify-content:center;gap:.25em .4em;
-  }
-  .poster .row-3{margin-top:16px;font-size:clamp(22px,3vw,40px);color:var(--accent)}
+  /* naam die alleen op een regel staat: breekt op smal scherm tussen woorden in plaats van over te lopen */
+  .poster .row-1 .solo{display:table;margin:0 auto}
   .diamond{
     display:inline-block;width:.22em;height:.22em;background:var(--accent);
     transform:rotate(45deg) translateY(-.2em);margin:0 .25em;
@@ -149,7 +146,6 @@
     .poster .row-1 .diamond,.poster .row-1 .poster-br{display:none}
     .poster .row-1 .long{font-size:1em;margin-top:0}
   }
-  .redacted{display:inline-block;width:var(--w,4em);height:.78em;background:var(--ink)}
   /* ---------- Polaroid bij hover of focus op een spreker ---------- */
   .act{position:relative;cursor:default}
   .act-photo{
@@ -274,9 +270,7 @@
 
     <section id="lineup" class="lineup" aria-label="Line-up">
       <div class="poster">
-        <p class="row-1"><span class="nowrap act" tabindex="0">Sibi Bonaparte<img class="act-photo" src="assets/sprekers/sibi-bonaparte.jpg" alt="Sibi Bonaparte in een wit T-shirt voor een gele muur, met achter hem een bronzen keizersstandbeeld" width="640" height="853"></span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap act" tabindex="0">Zus Van<img class="act-photo" src="assets/sprekers/zusvan.jpg" alt="Zus Van in een groene donsjas op een stapel houten planken in een weide bij schemer, handen bij de kraag" width="640" height="853"></span><br class="poster-br"> <span class="nowrap as-given act" tabindex="0">de KRONKel<img class="act-photo" src="assets/sprekers/dekronkel.jpg" alt="de KRONKel lachend in een zwart badpak op een rots aan een helderblauwe rivier in een kloof, met een touw in de hand" width="640" height="853"></span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap act" tabindex="0">Pollokrates<img class="act-photo" src="assets/sprekers/pollokrates.jpg" alt="Sepiaportret van Pollokrates in een Griekse toga, met de Akropolis op de achtergrond" width="639" height="960"></span><br class="poster-br"> <span class="nowrap act" tabindex="0">Jebbametdepet<img class="act-photo" src="assets/sprekers/jebbametdepet.jpg" alt="Jebbametdepet met rode baard, donkerblauwe pet en oranje fluojas, met een scheve grijns" width="220" height="330"></span><br class="poster-br"> <span class="long act" tabindex="0">Ministerie van romantische tegenslag<img class="act-photo" src="assets/sprekers/ministerie.jpg" alt="Zwart-witte selfie van het Ministerie van romantische tegenslag: twee mensen trekken een gek gezicht, de een met een schijfje citroen in de mond, de ander met een sigaret tussen de tanden" width="640" height="853"></span></p>
-        <p class="row-2" role="img" aria-label="naam nog geheim"><span class="redacted" style="--w:5em"></span></p>
-        <p class="row-3">en één geheime spreker</p>
+        <p class="row-1"><span class="nowrap act" tabindex="0">Sibi Bonaparte<img class="act-photo" src="assets/sprekers/sibi-bonaparte.jpg" alt="Sibi Bonaparte in een wit T-shirt voor een gele muur, met achter hem een bronzen keizersstandbeeld" width="640" height="853"></span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap act" tabindex="0">Zus Van<img class="act-photo" src="assets/sprekers/zusvan.jpg" alt="Zus Van in een groene donsjas op een stapel houten planken in een weide bij schemer, handen bij de kraag" width="640" height="853"></span><br class="poster-br"> <span class="nowrap as-given act" tabindex="0">de KRONKel<img class="act-photo" src="assets/sprekers/dekronkel.jpg" alt="de KRONKel lachend in een zwart badpak op een rots aan een helderblauwe rivier in een kloof, met een touw in de hand" width="640" height="853"></span> <span class="diamond" aria-hidden="true"></span> <span class="nowrap act" tabindex="0">Pollokrates<img class="act-photo" src="assets/sprekers/pollokrates.jpg" alt="Sepiaportret van Pollokrates in een Griekse toga, met de Akropolis op de achtergrond" width="639" height="960"></span><br class="poster-br"> <span class="nowrap act" tabindex="0">Jebbametdepet<img class="act-photo" src="assets/sprekers/jebbametdepet.jpg" alt="Jebbametdepet met rode baard, donkerblauwe pet en oranje fluojas, met een scheve grijns" width="220" height="330"></span><br class="poster-br"> <span class="solo">Alternative Researcher</span> <span class="long act" tabindex="0">Ministerie van romantische tegenslag<img class="act-photo" src="assets/sprekers/ministerie.jpg" alt="Zwart-witte selfie van het Ministerie van romantische tegenslag: twee mensen trekken een gek gezicht, de een met een schijfje citroen in de mond, de ander met een sigaret tussen de tanden" width="640" height="853"></span></p>
       </div>
       <p class="poster-note">De volgorde op de affiche is compleet willekeurig.</p>
     </section>
@@ -322,7 +316,7 @@
           <div class="pic"><img src="assets/sprekers/pollokrates.jpg" alt="Sepiaportret van Pollokrates in een Griekse toga, met de Akropolis op de achtergrond" width="639" height="960" loading="lazy"></div>
           <div>
             <h3 class="subhead">Pollokrates</h3>
-            <p class="secret" role="img" aria-label="Onderwerp nog geheim"><span style="--n:4"></span><span style="--n:9"></span><span style="--n:3"></span><span style="--n:6"></span></p>
+            <p class="secret" role="img" aria-label="Onderwerp nog geheim"><span style="--n:9"></span><span style="--n:3"></span><span style="--n:7"></span></p>
           </div>
         </article>
         <article class="card">
@@ -339,7 +333,14 @@
             <p class="secret" role="img" aria-label="Onderwerp nog geheim"><span style="--n:6"></span><span style="--n:2"></span><span style="--n:9"></span><span style="--n:3"></span><span style="--n:6"></span><span style="--n:7"></span><span style="--n:3"></span><span style="--n:2"></span><span style="--n:2"></span><span style="--n:6"></span><span style="--n:4"></span></p>
           </div>
         </article>
-        <p class="embargo">Alle onderwerpen blijven onder embargo tot de spreker het woord neemt. De naam van de laatste geheime spreker volgt nog.</p>
+        <article class="card">
+          <div class="pic" aria-hidden="true"><span class="ph">?</span></div>
+          <div>
+            <h3 class="subhead">Alternative Researcher</h3>
+            <p class="secret" role="img" aria-label="Onderwerp nog geheim"><span style="--n:10"></span></p>
+          </div>
+        </article>
+        <p class="embargo">Alle onderwerpen blijven onder embargo tot de spreker het woord neemt.</p>
       </div>
     </div>
   </section>
@@ -432,7 +433,7 @@
             <option>Pollokrates</option>
             <option>Zus Van</option>
             <option>Ministerie van romantische tegenslag</option>
-            <option>Een geheime spreker</option>
+            <option>Alternative Researcher</option>
           </select>
         </label>
         <button class="btn btn-ink" type="submit">Stuur via WhatsApp</button>
