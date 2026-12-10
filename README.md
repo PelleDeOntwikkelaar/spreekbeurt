@@ -1,6 +1,6 @@
 # Venneborgiaanse Spreekbeurtavond — Website
 
-One-page site for the first Venneborgiaanse Spreekbeurtavond: seven speakers, exactly ten minutes each, far too serious a face.
+One-page site for the first Venneborgiaanse Spreekbeurtavond: seven speakers, exactly ten minutes each, far too serious a face. The evening took place on 9 December 2026; the site is now "Het dossier", a look back at all seven speakers and their topics.
 
 **Event:** Woensdag 9 december 2026, deuren 19:00
 **Locatie:** Venneborgiaans Theater
@@ -12,16 +12,16 @@ Plain static HTML / CSS: a single `index.html` with inline CSS and one small scr
 
 - Display: [Big Shoulders Display](https://fonts.google.com/specimen/Big+Shoulders+Display) (600, 800, 900)
 - Body: [Spectral](https://fonts.google.com/specimen/Spectral) (400, 600, 400 italic)
-- RSVP: the form builds a `wa.me` link and opens WhatsApp. No backend.
+- Editie twee: WhatsApp-link
 
 ## Palette: Schoolbord en krijtroze
 
 | Token      | Hex       | Usage                                  |
 | ---------- | --------- | -------------------------------------- |
 | `--ground` | `#24453B` | Chalkboard green: hero, footer, titles |
-| `--accent` | `#FFB3C1` | Chalk pink: big title, buttons, RSVP   |
-| `--ink`    | `#1D2B26` | Text, house rules background           |
-| `--paper`  | `#EEF2EE` | Page background                        |
+| `--accent` | `#FFB3C1` | Chalk pink: title, stamp, edition two  |
+| `--ink`    | `#1D2B26` | Text, button                           |
+| `--paper`  | `#EEF2EE` | Paper tags in the dossier              |
 
 Full tokens, copy and decisions: [`docs/brief.md`](docs/brief.md).
 
@@ -51,7 +51,7 @@ GitHub Pages: Settings → Pages → Source "Deploy from a branch", branch `main
 ├── assets/
 │   ├── favicon.png
 │   ├── apple-touch-icon.png
-│   ├── sprekers/       # speaker photos for the polaroid hover
+│   ├── sprekers/       # speaker photos for the dossier polaroids
 │   └── og-image.png    # 1200×630 share image for WhatsApp
 ├── docs/
 │   └── brief.md        # tokens, copy, decisions, open items
